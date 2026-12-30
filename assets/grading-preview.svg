@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Color study, illustrative preview">
+  <defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#98A8BD"/><stop offset=".24" stop-color="#356AE6"/><stop offset=".5" stop-color="#36C5E8"/><stop offset=".72" stop-color="#17263B"/><stop offset="1" stop-color="#356AE6"/></linearGradient>
+  <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#273D5C"/><stop offset="1" stop-color="#101827"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#356AE6" stop-opacity=".34"/><stop offset="1" stop-color="#101827" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#98A8BD" stroke-opacity=".13" stroke-width="1"/></pattern>
+</defs><rect width="960" height="540" fill="#101827"/><ellipse cx="480" cy="250" rx="470" ry="260" fill="url(#glow)"/><rect width="960" height="540" fill="url(#grid)"/>
+  <g fill="#98A8BD" font-family="Arial,sans-serif" font-size="12" letter-spacing="2"><text x="30" y="35">H·A / STUDIO STUDIES</text><text x="30" y="514">COLOR STUDY</text><text x="930" y="514" text-anchor="end">ILLUSTRATIVE PREVIEW</text></g>
+  <defs><clipPath id="left"><rect x="105" y="82" width="375" height="350" rx="12"/></clipPath></defs>
+<rect x="105" y="82" width="750" height="350" rx="12" fill="url(#face)" stroke="#98A8BD"/>
+<g id="land"><path d="M105 345L255 181L382 307L525 154L696 320L855 203V432H105Z" fill="url(#metal)"/><path d="M105 385L310 272L477 345L641 244L855 365V432H105Z" fill="#17263B"/></g>
+<g clip-path="url(#left)" opacity=".75"><rect x="105" y="82" width="375" height="350" fill="#98A8BD" opacity=".45"/></g>
+<path d="M480 82V432" stroke="#F4F7FC" stroke-width="2"/><circle cx="480" cy="255" r="12" fill="#356AE6" stroke="#F4F7FC"/></svg>

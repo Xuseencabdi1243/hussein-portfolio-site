@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Editorial timeline, illustrative preview">
+  <defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#98A8BD"/><stop offset=".24" stop-color="#356AE6"/><stop offset=".5" stop-color="#36C5E8"/><stop offset=".72" stop-color="#17263B"/><stop offset="1" stop-color="#356AE6"/></linearGradient>
+  <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#273D5C"/><stop offset="1" stop-color="#101827"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#356AE6" stop-opacity=".34"/><stop offset="1" stop-color="#101827" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#98A8BD" stroke-opacity=".13" stroke-width="1"/></pattern>
+</defs><rect width="960" height="540" fill="#101827"/><ellipse cx="480" cy="250" rx="470" ry="260" fill="url(#glow)"/><rect width="960" height="540" fill="url(#grid)"/>
+  <g fill="#98A8BD" font-family="Arial,sans-serif" font-size="12" letter-spacing="2"><text x="30" y="35">H·A / STUDIO STUDIES</text><text x="30" y="514">EDITORIAL TIMELINE</text><text x="930" y="514" text-anchor="end">ILLUSTRATIVE PREVIEW</text></g>
+  <g stroke="#98A8BD" stroke-opacity=".25"><path d="M90 161H870M90 228H870M90 295H870M90 362H870"/></g>
+<g fill="url(#metal)" stroke="#36C5E8" stroke-opacity=".65">
+  <rect x="104" y="170" width="212" height="44" rx="7"/><rect x="324" y="170" width="260" height="44" rx="7"/><rect x="592" y="170" width="260" height="44" rx="7"/>
+  <rect x="104" y="237" width="360" height="44" rx="7"/><rect x="474" y="237" width="378" height="44" rx="7"/>
+</g><path d="M416 116V396" stroke="#F4F7FC" stroke-width="2"/><circle cx="416" cy="116" r="5" fill="#36C5E8"/>
+<g fill="none" stroke="#36C5E8" stroke-width="2"><path d="M104 328l3 -4l3 21l3 -16l3 11l3 -6l3 23l3 -18l3 13l3 -8l3 25l3 -20l3 15l3 -10l3 5l3 -22l3 17l3 -12l3 7l3 -24l3 19l3 -14l3 9l3 -4l3 21l3 -16l3 11l3 -6l3 23l3 -18l3 13l3 -8l3 25l3 -20l3 15l3 -10l3 5l3 -22l3 17l3 -12l3 7l3 -24l3 19l3 -14l3 9l3 -4l3 21l3 -16l3 11l3 -6l3 23l3 -18l3 13l3 -8l3 25l3 -20l3 15l3 -10l3 5l3 -22l3 17l3 -12l3 7l3 -24l3 19l3 -14l3 9l3 -4l3 21l3 -16l3 11l3 -6l3 23l3 -18l3 13l3 -8l3 25l3 -20l3 15l3 -10l3 5l3 -22l3 17l3 -12l3 7l3 -24l3 19l3 -14l3 9l3 -4l3 21l3 -16l3 11l3 -6l3 23l3 -18l3 13l3 -8l3 25l3 -20l3 15l3 -10l3 5l3 -22l3 17l3 -12l3 7l3 -24l3 19l3 -14l3 9l3 -4l3 21l3 -16l3 11l3 -6l3 23l3 -18l3 13l3 -8l3 25l3 -20l3 15l3 -10l3 5"/></g></svg>

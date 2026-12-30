@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Material study, illustrative preview">
+  <defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#98A8BD"/><stop offset=".24" stop-color="#356AE6"/><stop offset=".5" stop-color="#36C5E8"/><stop offset=".72" stop-color="#17263B"/><stop offset="1" stop-color="#356AE6"/></linearGradient>
+  <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#273D5C"/><stop offset="1" stop-color="#101827"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#356AE6" stop-opacity=".34"/><stop offset="1" stop-color="#101827" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#98A8BD" stroke-opacity=".13" stroke-width="1"/></pattern>
+</defs><rect width="960" height="540" fill="#101827"/><ellipse cx="480" cy="250" rx="470" ry="260" fill="url(#glow)"/><rect width="960" height="540" fill="url(#grid)"/>
+  <g fill="#98A8BD" font-family="Arial,sans-serif" font-size="12" letter-spacing="2"><text x="30" y="35">H·A / STUDIO STUDIES</text><text x="30" y="514">MATERIAL STUDY</text><text x="930" y="514" text-anchor="end">ILLUSTRATIVE PREVIEW</text></g>
+  <g stroke="#98A8BD" stroke-opacity=".55" stroke-width="1.5">
+  <circle cx="255" cy="267" r="90" fill="url(#metal)"/><circle cx="480" cy="267" r="90" fill="url(#face)"/><circle cx="705" cy="267" r="90" fill="url(#metal)"/>
+</g><g fill="none" stroke="#36C5E8" stroke-opacity=".35">
+  <ellipse cx="480" cy="267" rx="12" ry="89"/><ellipse cx="480" cy="267" rx="21" ry="89"/><ellipse cx="480" cy="267" rx="30" ry="89"/><ellipse cx="480" cy="267" rx="39" ry="89"/><ellipse cx="480" cy="267" rx="48" ry="89"/><ellipse cx="480" cy="267" rx="57" ry="89"/><ellipse cx="480" cy="267" rx="66" ry="89"/><ellipse cx="480" cy="267" rx="75" ry="89"/><ellipse cx="480" cy="267" rx="84" ry="89"/>
+</g><g fill="#98A8BD" font-family="Arial,sans-serif" font-size="15" text-anchor="middle"><text x="255" y="390">Metal</text><text x="480" y="390">Glass</text><text x="705" y="390">Composite</text></g></svg>
