@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xuseencabdi1243.github.io/hussein-portfolio-site/sitemap.xml
